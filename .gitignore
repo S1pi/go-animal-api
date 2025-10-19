@@ -1,0 +1,52 @@
+# Go
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, coverage
+*.test
+coverage.out
+
+# Output directories
+/bin/
+build/
+dist/
+pkg/
+
+# Dependency directories
+vendor/        # uncomment if you don't vendor dependencies in repo
+
+# Go workspace
+go.work
+
+# Environment files
+.env
+.env.*.local
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.iml
+*~
+*.swp
+
+# Database files
+*.db
+*.sqlite3
+
+# Node (if frontend present)
+node_modules/
+
+# Release artifacts
+release/
