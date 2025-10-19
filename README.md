@@ -1,6 +1,6 @@
-# Animal API - Palvelinohjelmointitehtävä
+# GO Animal API - Palvelinohjelmointitehtävä
 
-REST API eläintietojen hallintaan. Toteutettu Go:lla ja MongoDB:llä.
+ANIMAL REST API. Toteutettu Go:lla ja MongoDB:llä.
 
 ## Suoritetut stepit
 
@@ -19,13 +19,13 @@ Tutustuttu Go REST API tutoriaaleihin ja opeteltu seuraavat asiat:
 
 ### Step 2: API:n toteutus
 
-Toteutettu täydellinen REST API seuraavilla ominaisuuksilla:
+Toteutettu GO REST API seuraavilla ominaisuuksilla:
 
 - **GET** - Kaikkien eläinten haku (`/animals`) ja yksittäisen eläimen haku (`/animals/{id}`)
 - **POST** - Uuden eläimen luonti validoinnilla (pakolliset kentät: name, species)
 - **PUT** - Olemassa olevan eläimen päivitys
 - **DELETE** - Eläimen poisto
-- **MongoDB** - Tietojen pysyvä tallennus MongoDB-tietokantaan
+- **MongoDB** - Tietojen pysyvä tallennus MongoDB-tietokantaan (Docker)
 - **Validointi** - Syötteiden tarkistus (tyhjät arvot estetty)
 - **Error handling** - Asianmukaiset HTTP-statuskoodit (200, 201, 204, 400, 404, 500)
 
